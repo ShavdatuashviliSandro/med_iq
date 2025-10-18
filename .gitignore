@@ -1,0 +1,15 @@
+# Local overrides
+med_iq/local_settings.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtualenv
+.venv/
+
+# Django
+staticfiles/
+.media/
